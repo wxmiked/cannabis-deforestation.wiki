@@ -4,6 +4,7 @@ Welcome to the cannabis-deforestation wiki!
 ## National Agriculture Imagery Program
 * [NAIP on Google Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/USDA_NAIP_DOQQ)
   After setting up a Earth Engine project in GCP, you can use this example to browse imagery.
+* [TorchGeo NAIP dataset](https://torchgeo.readthedocs.io/en/stable/api/datasets.html#naip)
 
 ## Calaveras County list of cannabis growers
 
