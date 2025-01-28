@@ -44,3 +44,7 @@ Ben Diamond
 ```
 
 [public record cannabis cultivation database feb 2018.pdf](https://github.com/user-attachments/files/18575077/public.record.cannabis.cultivation.database.feb.2018.pdf)
+
+# Machine learning tools
+* [FastAI-TorchGeo extension](https://github.com/butchland/fastai-torchgeo)
+* [FastAI TorchGeo tutorial using LandSat for feature classification](https://github.com/butchland/fastai-torchgeo/blob/master/nbs/tutorials/03-eurosat-classification.ipynb)
