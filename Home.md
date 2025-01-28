@@ -6,6 +6,8 @@ Welcome to the cannabis-deforestation wiki!
   After setting up a Earth Engine project in GCP, you can use this example to browse imagery.
 
 ## Calaveras County list of cannabis growers
+
+### Public Records Act request
 This 2016 [Calaveras Enterprise article](https://www.calaverasenterprise.com/articles/news/planning-department-releases-list-of-pot-growers/) mentions that:
   1. "A list of nearly 1,000 applicants to be legal cannabis growers in Calaveras County was released Wednesday by the Calaveras County Planning Department."
   1. '“This is a snapshot in time as of last Friday,” said Planning Director Peter Maurer on Thursday. “We’re going to update this list every week.'
@@ -26,3 +28,18 @@ Please let me know if you need any additional information.
 Thank you,
 Mike Dvorak
   ```
+
+### PRA response
+Only four short days later, I got the following response from the Calaveras County Planning Commission Department:
+```
+Good Morning,
+
+Per your request, please find attached the last list of registrants from the Urgency Ordinance that was published in February 2018. Unfortunately the only format that we appear to have it in is a pdf.
+
+Please feel free to contact me if you have any questions.
+
+Regards,
+Ben Diamond
+```
+
+[public record cannabis cultivation database feb 2018.pdf](https://github.com/user-attachments/files/18575077/public.record.cannabis.cultivation.database.feb.2018.pdf)
