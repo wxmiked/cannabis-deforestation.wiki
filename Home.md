@@ -7,6 +7,7 @@ Welcome to the cannabis-deforestation wiki!
 * [TorchGeo NAIP dataset](https://torchgeo.readthedocs.io/en/stable/api/datasets.html#naip)
 * [USGS API Docs](https://m2m.cr.usgs.gov/api/docs/json/)
 * [USGS API Test Page](https://m2m.cr.usgs.gov/api/test/json/) - Useful for debugging imagery requests.
+* [USGS Data Distribution Service](https://dds.cr.usgs.gov/queue/pending/1) - Useful to debug USGS API requests. 
 
 ### USGS EROS Data Products Request
 On 2025-02-14, the following request was made to obtain access to the NAIP dataset from here: https://ers.cr.usgs.gov/profile/access
