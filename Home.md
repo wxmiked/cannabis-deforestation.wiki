@@ -8,6 +8,13 @@ Welcome to the cannabis-deforestation wiki!
 * [USGS API Docs](https://m2m.cr.usgs.gov/api/docs/json/)
 * [USGS API Test Page](https://m2m.cr.usgs.gov/api/test/json/) - Useful for debugging imagery requests.
 
+## USGS EROS Data Products Request
+On 2025-02-14, the following request was made to obtain access to the NAIP dataset from here: https://ers.cr.usgs.gov/profile/access
+You first need to create a login.
+
+* Data Products Required --> "NAIP over select California counties for the years between 2014 and 2018"
+* Detailed Justification --> "Looking calculate the amount of deforestation in California counties between the years 2016 and 2018 for a public interest research project. The results will be published initially as a blog format and potentially in a peer-reviewed publication if successful."
+
 ## Calaveras County list of cannabis growers
 
 ### Public Records Act request
@@ -46,13 +53,6 @@ Ben Diamond
 ```
 
 [public record cannabis cultivation database feb 2018.pdf](https://github.com/user-attachments/files/18575077/public.record.cannabis.cultivation.database.feb.2018.pdf)
-
-## USGS EROS Data Products Request
-On 2025-02-14, the following request was made to obtain access to the NAIP dataset from here: https://ers.cr.usgs.gov/profile/access
-You first need to create a login.
-
-* Data Products Required --> "NAIP over select California counties for the years between 2014 and 2018"
-* Detailed Justification --> "Looking calculate the amount of deforestation in California counties between the years 2016 and 2018 for a public interest research project. The results will be published initially as a blog format and potentially in a peer-reviewed publication if successful."
 
 # Machine learning tools
 * [FastAI-TorchGeo extension](https://github.com/butchland/fastai-torchgeo)
