@@ -28,7 +28,7 @@ Dear Planning Commission Clerk,
 
 I am submitting Public Records Act to your department. Respectfully, you have 10-calendar days to comply with this request under California law.
 
-This Calaveras Enterprise publish an article in 2016 with a copy of a "list of nearly 1,000 applicants [cannabis grower]", which was released by your department. https://www.calaverasenterprise.com/articles/news/planning-department-releases-list-of-pot-growers/
+The Calaveras Enterprise published an article in 2016 with a copy of a "list of nearly 1,000 applicants [cannabis grower]", which was released by your department. https://www.calaverasenterprise.com/articles/news/planning-department-releases-list-of-pot-growers/
 
 That same article references weekly updates to that list. Specifically, '“This is a snapshot in time as of last Friday,” said Planning Director Peter Maurer on Thursday. “We’re going to update this list every week.'
 
